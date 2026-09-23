@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "955805ce6dc10a29ad58f47d",
+  "owner": "jkcgyju7",
+  "repo": "page-632ec7d8f4873942331089eb",
+  "title": "WsTk",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "632ec7d8f4873942331089eb",
+      "a": "WsTk",
+      "b": "稳定全球clash加速器",
+      "entity": "WsTk",
+      "brand": "WsTk",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "d677f9c5cc515e31f26dd32e3045404b4b74808af29f7e7f2620f246de8ed330",
+      "content": {
+        "primary_entity": "WsTk",
+        "keyword1": "WsTk",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_DESCRIPTION": "，按设备数量与流量需求划分基础版、旗舰版和团队版，订阅链接导入 Clash 客户端后即可在多平台设备上使用，月付年付灵活切换。",
+          "AI_HERO_SUBTITLE": "WsTk 让跨区连接更省心",
+          "AI_HERO_INTRO": "WsTk 提供适配 Clash 的海外加速服务，按设备数量和流量需求划分基础版、旗舰版与团队版。订阅链接导入后跟随客户端文档完成配置，即可在多平台设备上使用。",
+          "AI_VISUAL_TITLE": "WsTk 跨区加速",
+          "AI_HIGHLIGHT_1": "按设备数量选择套餐",
+          "AI_HIGHLIGHT_2": "订阅链接导入 Clash 客户端",
+          "AI_HIGHLIGHT_3": "月付年付灵活切换",
+          "AI_FEATURES_TITLE": "WsTk 套餐与订阅要点",
+          "AI_FEATURES_INTRO": "从设备数、流量和订阅周期三个角度挑选适合的套餐。",
+          "AI_FEATURE_TITLE_1": "按设备数选套餐",
+          "AI_FEATURE_TEXT_1": "基础版支持 3 台设备，旗舰版支持 5 台，团队版可满足 20 台设备同时在线。",
+          "AI_FEATURE_TITLE_2": "按流量定档位",
+          "AI_FEATURE_TEXT_2": "基础版每月 100GB，旗舰版 300GB，团队版 1000GB，按月度用量选择合适档位。",
+          "AI_FEATURE_TITLE_3": "订阅周期灵活",
+          "AI_FEATURE_TEXT_3": "各套餐支持月付或年付，年付方案在总价上更划算，可按使用时长灵活切换。",
+          "AI_CLIENTS_TITLE": "选择设备客户端",
+          "AI_CLIENTS_INTRO": "根据设备类型选择 Clash 客户端并导入 WsTk 订阅链接，不同平台请参考对应客户端文档。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版适合轻量使用，旗舰版兼顾流媒体与游戏加速，团队版满足多设备高带宽场景。",
+          "AI_GUIDE_TITLE": "配置使用三步",
+          "AI_GUIDE_INTRO": "先选套餐，再确认设备适配，最后按客户端文档导入订阅。",
+          "AI_STEP_TITLE_1": "选择服务套餐",
+          "AI_STEP_TEXT_1": "根据设备数量和每月流量需求，在基础版、旗舰版与团队版中选定合适档位。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认设备类型与操作系统，选择对应的 Clash 客户端版本并检查系统要求。",
+          "AI_STEP_TITLE_3": "配置订阅链接",
+          "AI_STEP_TEXT_3": "依照所用客户端的文档步骤导入 WsTk 订阅链接，完成后即可开始使用。",
+          "AI_CLOSING_TITLE": "WsTk 跨区加速",
+          "AI_CLOSING_TEXT": "选定套餐并按客户端文档完成订阅配置，让多设备连接更顺畅。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与套餐周期。",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB、支持 3 台设备；旗舰版每月 300GB、支持 5 台设备；团队版每月 1000GB、支持 20 台设备。按年付价格更划算，可根据日常用量和设备数选择。",
+          "AI_FAQ_ANSWER_2": "旗舰版包含 IPLC 专线节点并对游戏加速优化，团队版提供 VIP 专属高带宽节点。普通浏览可选基础版，对延迟较敏感的场景建议从旗舰版起步。",
+          "AI_FAQ_ANSWER_3": "在客户端中导入订阅链接即可自动同步节点。不同系统的客户端操作略有差异，请依照对应客户端文档完成导入和更新。",
+          "AI_FAQ_ANSWER_4": "基础版适合手机与笔记本各一台左右的轻度用户，旗舰版适合同时使用多台设备的家庭或个人，团队版适合设备数量较多的多人协作场景。",
+          "AI_FAQ_ANSWER_5": "基础版与旗舰版按年付分别为 ¥150/年、¥350/年，团队版按年付为 ¥850/年。长期使用选择年付可以降低月均成本。",
+          "AI_FAQ_QUESTION_1": "WsTk 套餐的流量和设备数量分别是多少？",
+          "AI_FAQ_QUESTION_2": "旗舰版的专线节点适合哪些使用场景？",
+          "AI_FAQ_QUESTION_3": "订阅链接如何导入到客户端？",
+          "AI_FAQ_QUESTION_4": "不同设备数量应该选哪个套餐？",
+          "AI_FAQ_QUESTION_5": "按年付相比按月付有什么差别？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xn--3oqz9f82do84cguv.com",
+    "host": "xn--3oqz9f82do84cguv.com"
+  },
+  "file_hashes": {
+    "index.html": "81e2f492e1ee928e9519ceb28bab6c97c228a82ecc6686149f1456690ab65439",
+    "sitemap.xml": "fd529e8b96050f954818ad61182388a58f5b854e6535558605868e036d6b7f49",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "acb1a1f84b96e83b1b693affb82ed7511d3a6244f5e082667af8336887b856c1",
+    "robots.txt": "35805ad304af08c2f3fbb4d0142c4a93589ff4ee272fad83948d91f77b0cfdaa",
+    "ce84e40fd07cdad251f06f268f145bde.txt": "fe3b7c2c539a4a62e943fcc6c7dbe6e809be70f25864885870e4458d1a5151a8"
+  },
+  "revision": "4522ab5c75065e099f19e9e291e09155880b4a9aa20925127edd789f9b4194d9"
+}
